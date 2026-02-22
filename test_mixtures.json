@@ -1,0 +1,249 @@
+[
+  {
+    "ind1": "Ind_0001",
+    "ind2": "Ind_0003",
+    "ratio": 0.5,
+    "mixture": {
+      "mh01SCUZJ-0000740": {
+        "C:C:T:C:G:C:A:C:C:A:C:G:C:A:C": 45,
+        "T:T:G:T:A:C:A:C:C:G:T:G:C:A:C": 435
+      },
+      "mh01WL-090": {
+        "C:G:G:A:T": 45,
+        "C:G:A:G:T": 64,
+        "T:T:A:G:T": 94
+      },
+      "mh01KK-172.v1": {
+        "C:T:G": 434,
+        "A:C:G": 43
+      },
+      "mh01KK-172.v2": {
+        "C:C:T:A:G:C:G": 463,
+        "A:C:C:T:G:C:G": 50
+      },
+      "mh01KK-172.v3": {
+        "A:C:T:T:A:G:C:G": 54,
+        "A:C:C:T:T:G:C:G": 55,
+        "C:C:T:T:A:G:C:G": 101
+      },
+      "mh01USC-1pA": {
+        "G:C:G:G": 109,
+        "G:C:C:G": 48,
+        "A:C:G:C": 47
+      },
+      "mh01LS-1pA": {
+        "A:A:C:G": 437,
+        "G:T:T:A": 48
+      },
+      "mh01SCUZJ-0010491": {
+        "T:A:G:G:G": 208,
+        "C:G:G:A:C": 208
+      },
+      "mh01WL-097.v2": {
+        "G:T:A:C:G:C:A:T": 52,
+        "G:T:A:C:G:C:A:C": 421
+      },
+      "mh01WL-097.v1": {
+        "G:C:A:C:C": 844
+      }
+    }
+  },
+  {
+    "ind1": "Ind_0002",
+    "ind2": "Ind_0001",
+    "ratio": 0.3,
+    "mixture": {
+      "mh01SCUZJ-0000740": {
+        "T:C:T:C:A:C:A:C:C:G:T:G:C:A:C": 28,
+        "T:T:G:T:A:C:A:C:C:G:T:G:C:A:C": 225,
+        "C:C:T:C:G:C:A:C:C:A:C:G:C:A:C": 79
+      },
+      "mh01WL-090": {
+        "C:G:G:A:T": 414,
+        "C:G:A:G:T": 59
+      },
+      "mh01KK-172.v1": {
+        "A:T:G": 27,
+        "C:T:G": 502
+      },
+      "mh01KK-172.v2": {
+        "C:C:T:A:G:C:G": 190,
+        "A:C:C:T:G:C:G": 224
+      },
+      "mh01KK-172.v3": {
+        "A:C:T:T:A:G:C:G": 184,
+        "A:C:C:T:T:G:C:G": 188
+      },
+      "mh01USC-1pA": {
+        "G:C:G:G": 830
+      },
+      "mh01LS-1pA": {
+        "A:A:C:G": 479,
+        "G:A:C:G": 33
+      },
+      "mh01SCUZJ-0010491": {
+        "T:G:G:G:G": 37,
+        "C:G:G:G:C": 26,
+        "T:A:G:G:G": 79,
+        "C:G:G:A:C": 63
+      },
+      "mh01WL-097.v2": {
+        "G:T:A:C:G:C:A:C": 365,
+        "G:T:A:C:G:C:A:T": 66
+      },
+      "mh01WL-097.v1": {
+        "G:C:A:C:C": 506,
+        "A:C:A:C:C": 31
+      }
+    }
+  },
+  {
+    "ind1": "Ind_0005",
+    "ind2": "Ind_0001",
+    "ratio": 0.7,
+    "mixture": {
+      "mh01SCUZJ-0000740": {
+        "T:T:G:T:A:C:A:C:C:G:T:G:C:A:C": 526,
+        "C:C:T:C:G:C:A:C:C:A:C:G:C:A:C": 28
+      },
+      "mh01WL-090": {
+        "T:T:A:G:T": 76,
+        "C:G:G:A:T": 174,
+        "C:G:A:G:T": 34
+      },
+      "mh01KK-172.v1": {
+        "C:T:G": 838
+      },
+      "mh01KK-172.v2": {
+        "C:C:T:A:G:C:G": 470,
+        "A:C:C:T:G:C:G": 30
+      },
+      "mh01KK-172.v3": {
+        "C:C:T:T:A:G:C:G": 61,
+        "A:C:T:T:A:G:C:G": 196,
+        "A:C:C:T:T:G:C:G": 23
+      },
+      "mh01USC-1pA": {
+        "G:C:G:G": 764
+      },
+      "mh01LS-1pA": {
+        "G:A:C:G": 68,
+        "A:A:C:G": 373
+      },
+      "mh01SCUZJ-0010491": {
+        "C:G:G:G:G": 84,
+        "C:G:G:A:C": 224,
+        "T:A:G:G:G": 31
+      },
+      "mh01WL-097.v2": {
+        "G:T:A:C:G:C:A:T": 203,
+        "G:T:A:C:G:C:A:C": 216
+      },
+      "mh01WL-097.v1": {
+        "G:C:G:C:C": 68,
+        "A:C:A:C:C": 69,
+        "G:C:A:C:C": 70
+      }
+    }
+  },
+  {
+    "ind1": "Ind_0004",
+    "ind2": "Ind_0003",
+    "ratio": 0.3,
+    "mixture": {
+      "mh01SCUZJ-0000740": {
+        "T:T:G:C:G:C:A:C:C:G:T:G:C:A:C": 37,
+        "T:T:G:T:A:C:A:C:T:A:C:G:C:A:C": 40,
+        "T:T:G:T:A:C:A:C:C:G:T:G:C:A:C": 141
+      },
+      "mh01WL-090": {
+        "C:G:G:A:C": 26,
+        "C:G:G:A:T": 42,
+        "T:T:A:G:T": 143
+      },
+      "mh01KK-172.v1": {
+        "C:T:G": 178,
+        "A:T:G": 30,
+        "A:C:G": 69
+      },
+      "mh01KK-172.v2": {
+        "C:C:T:A:G:C:G": 494,
+        "A:C:C:T:G:C:G": 28
+      },
+      "mh01KK-172.v3": {
+        "A:C:C:T:T:G:C:G": 25,
+        "C:C:T:T:A:G:C:G": 492
+      },
+      "mh01USC-1pA": {
+        "A:C:G:C": 189,
+        "A:C:G:G": 28,
+        "G:C:C:G": 74
+      },
+      "mh01LS-1pA": {
+        "G:T:T:A": 195,
+        "A:A:C:G": 191
+      },
+      "mh01SCUZJ-0010491": {
+        "C:G:G:A:C": 431,
+        "T:A:G:G:G": 85
+      },
+      "mh01WL-097.v2": {
+        "G:T:A:C:G:C:A:C": 500,
+        "G:T:A:C:G:C:A:T": 31
+      },
+      "mh01WL-097.v1": {
+        "G:C:A:T:C": 33,
+        "G:C:A:C:C": 509
+      }
+    }
+  },
+  {
+    "ind1": "Ind_0005",
+    "ind2": "Ind_0003",
+    "ratio": 0.7,
+    "mixture": {
+      "mh01SCUZJ-0000740": {
+        "T:T:G:T:A:C:A:C:C:G:T:G:C:A:C": 828
+      },
+      "mh01WL-090": {
+        "T:T:A:G:T": 374,
+        "C:G:G:A:T": 71
+      },
+      "mh01KK-172.v1": {
+        "C:T:G": 474,
+        "A:C:G": 27
+      },
+      "mh01KK-172.v2": {
+        "C:C:T:A:G:C:G": 757
+      },
+      "mh01KK-172.v3": {
+        "C:C:T:T:A:G:C:G": 371,
+        "A:C:T:T:A:G:C:G": 78
+      },
+      "mh01USC-1pA": {
+        "G:C:G:G": 134,
+        "G:C:C:G": 21,
+        "A:C:G:C": 27
+      },
+      "mh01LS-1pA": {
+        "G:A:C:G": 71,
+        "A:A:C:G": 226,
+        "G:T:T:A": 36
+      },
+      "mh01SCUZJ-0010491": {
+        "C:G:G:G:G": 68,
+        "C:G:G:A:C": 194,
+        "T:A:G:G:G": 21
+      },
+      "mh01WL-097.v2": {
+        "G:T:A:C:G:C:A:T": 58,
+        "G:T:A:C:G:C:A:C": 427
+      },
+      "mh01WL-097.v1": {
+        "G:C:G:C:C": 66,
+        "A:C:A:C:C": 75,
+        "G:C:A:C:C": 61
+      }
+    }
+  }
+]
